@@ -1,4 +1,4 @@
-{% set version = "2026.03.11" %}
+{% set version = "2026.12.19" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/riskRegression_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/riskRegression/riskRegression_{{ version }}.tar.gz
-  sha256: 7c6e4af9a1a165212f24cd9f8065d0fdda39f3ada9ff97b88c31c30e3263f5ce
+  sha256: 80f5dd8b3f3e7e7a54bfb957c2279fca05ad0c949d231a1512db80017a60fd1c
 
 build:
   number: 0
