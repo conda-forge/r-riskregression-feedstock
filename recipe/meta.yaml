@@ -3,7 +3,7 @@
 
 package:
   name: r-riskregression
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 80f5dd8b3f3e7e7a54bfb957c2279fca05ad0c949d231a1512db80017a60fd1c
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
